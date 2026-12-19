@@ -1,0 +1,176 @@
+/* Header Section */
+.mainHeaderSection {
+  background-color: #ffffff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 10px 0;
+  position: relative;
+  z-index: 100;
+  border-bottom: 2px solid #e28c1c;
+}
+
+/* Center Logo */
+.siteBranding {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  text-align: center;
+}
+
+.mainLogo {
+  width: 140px;
+  height: auto;
+  display: block;
+  margin: 0 auto; /* Ensure it's centered */
+  transition: transform 0.3s ease-in-out;
+}
+
+.mainLogo:hover {
+  transform: scale(1.05);
+}
+
+/* Navbar Styles */
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  background: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Navigation Links */
+.navLink {
+  color: #333;
+  font-weight: 500;
+  text-decoration: none;
+  padding: 10px 15px;
+  transition: all 0.3s ease-in-out;
+  position: relative;
+}
+
+.navLink:hover,
+.navLink.active {
+  color: #e28c1c;
+}
+
+/* Active link underline effect */
+.navLink::after {
+  content: "";
+  display: block;
+  width: 0;
+  height: 2px;
+  background: #e28c1c;
+  transition: width 0.3s ease-in-out;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.navLink.active::after {
+  width: 50%;
+}
+
+/* Active Dropdown Styling */
+.activeDropdown {
+  background-color: #e28c1c !important;
+  color: white !important;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+/* Style for Hot & Sale labels */
+.hot, .sale {
+  background-color: #6f4f22; 
+  color: white;
+  padding: 3px 8px;
+  font-size: 12px;
+  border-radius: 4px;
+  margin-left: 8px;
+  font-weight: bold;
+  display: inline-block;
+  text-transform: uppercase;
+}
+
+/* Menu Icon Styling */
+.menuIconWrapper {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.itemIcon {
+  position: relative;
+  padding: 8px;
+  cursor: pointer;
+  transition: transform 0.3s ease-in-out;
+}
+
+.itemIcon:hover {
+  transform: scale(1.1);
+}
+
+/* Cart & Wishlist Counter */
+.itemCount {
+  height: 20px;
+  width: 20px;
+  text-align: center;
+  position: absolute;
+  top: -5px;
+  right: 6px;
+  background-color: #e28c1c;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 3px;
+  border-radius: 50%;
+  line-height: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* User Icon */
+.user {
+  color: #333;
+  margin-right: 10px;
+  transition: color 0.3s ease-in-out;
+}
+
+.user:hover {
+  color: #e28c1c;
+}
+
+/* Remove bullet points from lists */
+li {
+  list-style: none;
+}
+
+/* Remove dropdown arrow */
+.noArrowDropdown .dropdown-toggle::after {
+  display: none !important;
+}
+
+/* Responsive Navbar */
+@media (max-width: 768px) {
+  .navbar {
+    justify-content: space-between;
+    padding: 10px;
+  }
+
+  .navLink {
+    padding: 8px;
+    font-size: 14px;
+  }
+
+  .mainLogo {
+    width: 80px;
+  }
+
+  .itemCount {
+    height: 16px;
+    width: 16px;
+    font-size: 10px;
+  }
+}

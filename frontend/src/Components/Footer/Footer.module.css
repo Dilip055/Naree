@@ -1,0 +1,93 @@
+/* Footer.css */
+.footer {
+    background-color: #ffdfd7;
+    color: #ffffff;
+    padding: 40px 0;
+    font-family: Arial, sans-serif;
+  }
+  
+.footerLogo img{
+    width: 160px;
+    height: auto;
+}
+.footerMenu{
+  display: flex;
+  justify-content: space-evenly
+}
+.footerheading, .footercolblock{
+  margin-bottom: 8px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #e28c1c;
+  
+}
+.footerInfo{
+
+ padding-left: 0px;
+}
+.footerInfo ul li{
+  list-style: none;
+
+}
+.footerInfo li p{
+  font-size: 15px;
+  color: #000;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 13px;
+}
+.tfsocialicon{
+  display: flex;
+  justify-content: start;
+  padding-left: 0px;
+  gap: 20px;
+  margin-top: 30px;
+  border-radius: 5px;
+}
+.tfsocialicon li a img{
+ height: 30px;
+ width: 30px;
+ 
+  
+}
+.tfCollapseContent ul {
+  list-style: none;
+  padding-left: 0px;
+  
+}
+.tfCollapseContent ul li{
+  list-style: none;
+
+}
+.tfCollapseContent ul li a{
+  font-size: 15px;
+color: #000;
+display: flex;
+align-items: center;
+gap: 9px;
+margin-top: 13px;
+text-decoration: none;
+}
+
+.textCaption1{
+  font-size: 15px;
+    color: #000;
+    font-weight: 400;
+}
+.sibFormMessagePanelTextCenter input{
+    width: 90%;
+    height: 50px;
+    border-radius: 5px;
+    border: none;
+    padding: 10px;
+    font-size: 15px;  
+    color: #000;
+}
+.footerBottom{
+    text-align: center;
+    font-size: 15px;
+    color: #000;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}

@@ -1,0 +1,25 @@
+/* Ensure slider container takes full width */
+.slidercontainer {
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+/* Ensure each slide maintains equal height */
+.bannerslide {
+
+    height: 550px; /* Adjust as per your requirement */
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Ensure images are fully responsive and consistent */
+.bannerslide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Crop to fit the area */
+    overflow: hidden;
+}

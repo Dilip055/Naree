@@ -1,0 +1,42 @@
+.topNavbar {
+  width: 100%;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-top: 3px solid #f5c6c6; /* Light pinkish border like in the image */
+  border-bottom: 2px solid #e28c1c;
+}
+
+.logoContainer {
+  text-align: center;
+}
+
+.logo {
+  height: 120px; /* Adjust size */
+  object-fit: contain;
+}
+.LogoutBtn{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 20px;
+
+}
+.btnlogout{
+    background: #e28c1c;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: background 0.3s ease;
+    text-decoration: none;
+}
+
+.btnlogout:hover {
+    background: #c16e2b;
+}

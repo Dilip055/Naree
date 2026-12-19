@@ -1,0 +1,42 @@
+/* Top Navigation Bar */
+.marqueetopnav {
+    border-bottom: 1px solid #ddd;
+    width: 100%;
+}
+
+/* Text inside the marquee */
+.marqueetopnav p {
+    color: #000;
+    text-align: center;
+    font-size: 13px;
+    padding: 6px;
+    margin-bottom: 0;
+}
+
+/* SALE Button Styling */
+.marqueelink {
+    position: relative;
+    display: inline-block;
+    width: 51px; /* Adjusted for image size */
+    height: 30px; /* Adjusted for image size */
+    text-indent: -9999px; /* Hide text while keeping it accessible */
+    background-image: url('/src/assets/Logo/sale.gif'); /* Ensure this path is correct */
+    background-repeat: no-repeat;
+    background-size: contain;
+    vertical-align: middle;
+}
+
+/* Hover effect */
+.marqueelink:hover {
+    transform: scale(1.1);
+    transition: 0.3s ease-in-out;
+}
+
+@media (max-width: 768px) {
+    .marqueetopnav p {
+        font-size: 11px;
+        padding: 2px 0;
+        margin-bottom: 0;
+    }
+    
+}

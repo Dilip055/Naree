@@ -1,0 +1,54 @@
+.shopContainer {
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+  background-color: #f8f9fa; /* Light background for a modern look */
+}
+
+/* Sidebar Styling */
+.shopSidebar {
+  width: 350px;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.shopSidebar h2 {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* Filter Group Styling */
+.filterGroup {
+  margin-bottom: 15px;
+}
+
+.filterGroup label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+.filterGroup select {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.filterGroup select:hover {
+  border-color: #007bff;
+}
+
+/* Product Display */
+.shopBody {
+ 
+}

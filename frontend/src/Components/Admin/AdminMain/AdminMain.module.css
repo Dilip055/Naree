@@ -1,0 +1,13 @@
+.adminContainer {
+    display: flex;
+  }
+  
+  .mainContent {
+    margin-left: 220px;
+    width: 100%;
+  }
+  
+  .content {
+    padding: 20px;
+  }
+  

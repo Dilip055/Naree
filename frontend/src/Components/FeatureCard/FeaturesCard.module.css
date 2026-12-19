@@ -1,0 +1,89 @@
+.featurescontainer {
+
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    flex-wrap: wrap;
+    margin-top: 80px;
+    margin-bottom: 80px;
+  }
+  
+  .featurecard {
+    border: 3px solid #ccc;
+    border-radius: 20px;
+    height: 150px;
+    width: 300px;
+    
+    text-align: center;
+    cursor: pointer;
+    padding: 30px 10px;
+    transition: transform 0.3s ease-in-out;
+  }
+  .featurecard p{
+    font-size: 16px;
+    color: #e2c1c;
+  
+  }
+  
+  .featurecard:hover {
+    transform: scale(1.1);
+  }
+  .icon{
+    display: block;
+    margin-bottom: 10px;
+    color: #e28c1c;
+  }
+  .icon svg {
+    font-size: 40px;
+    margin-bottom: 10px;
+  }
+  
+  .toptitle{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .toptitle span{
+    cursor: pointer;
+  }
+  .toptitle span:hover{
+    color: #FF6584;
+    font-weight: bold;
+  
+  }
+/* Modal Popup */
+.modaloverlay {
+    z-index: 1000;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .modalcontent {
+    background: white!important;
+    max-width: 500px;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    min-width: 300px;
+  }
+  .modalcontent button{
+    background: #6f4f22;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+  }
+  .modalcontent p{
+    font-size: 16px;
+    margin-bottom: 20px;
+  }  
+  

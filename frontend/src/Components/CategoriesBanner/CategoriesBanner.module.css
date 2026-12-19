@@ -1,0 +1,68 @@
+.sareecontainer {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap; /* Allows wrapping on smaller screens */
+    margin-top: 80px;
+    margin-bottom: 80px;
+  }
+  
+  .sareecard {
+    width: 30%;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+  }
+  
+  .sareecard:hover {
+    transform: scale(1.05);
+  }
+  
+  .sareeImage {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+  
+  .sareetext {
+    padding: 25px;
+    
+    
+  }
+  .sareetext h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  .sareetext h2 {
+    margin-bottom: 20px;
+  }
+  
+  .shopnowbtn {
+    background: #e28c1c;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+   
+    transition: background 0.3s ease;
+    text-decoration: none;
+  }
+  
+  @media (max-width: 1024px) {
+    .sareecard {
+      width: 45%;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .sareecard {
+      width: 100%;
+    }
+  }
+  

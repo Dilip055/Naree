@@ -1,0 +1,91 @@
+
+  .cardShop .title{
+    color: #333;
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 36px;
+    
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.2);
+    position: relative;
+  }
+
+  /* Pagination Container */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    padding: 10px;
+    margin-top: 20px;
+  }
+  
+  /* Page Number Styling */
+  .pageItem {
+    margin: 0 5px;
+  }
+  
+  .pagelink {
+    display: inline-block;
+   
+    text-decoration: none;
+    background-color: #fff!important; /* Set background color */
+    color: #000!important; /* Set text color */
+    border-radius: 50%;
+    height: 40px;
+    width: 40px;
+    line-height: 38px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    transition: background-color 0.3s ease;
+  }
+  
+
+  
+  /* Active Page Styling */
+  .active .pagelink {
+    background-color: #e28c1c!important; /* Set active color */
+    color: #000;
+    font-weight: bold;
+    border: 2px solid #fff!important;
+  }
+  
+  /* Disabled Button */
+  .disabled {
+    opacity: 0.5;
+    pointer-events: none;
+  }
+  
+  /* Previous & Next Buttons */
+  .prevlink,
+  .nextlink {
+  display: none;
+  }
+  /* Container for products */
+.productGrid {
+ width: 1300px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 items per row */
+  justify-content: center;
+  margin: auto;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1024px) {
+  .productGrid {
+    grid-template-columns: repeat(3, 1fr); /* 3 items per row on medium screens */
+  }
+}
+
+@media (max-width: 768px) {
+  .productGrid {
+    grid-template-columns: repeat(2, 1fr); /* 2 items per row on tablets */
+  }
+}
+
+@media (max-width: 480px) {
+  .productGrid {
+    grid-template-columns: repeat(1, 1fr); /* 1 item per row on small screens */
+  }
+}
