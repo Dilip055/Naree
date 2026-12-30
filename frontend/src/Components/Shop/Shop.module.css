@@ -1,13 +1,14 @@
 .shopContainer {
   display: flex;
+  align-items: flex-start;
   gap: 20px;
-  padding: 30px;
+  padding: 30px clamp(16px, 3vw, 40px);
   background-color: #f8f9fa; /* Light background for a modern look */
 }
 
 /* Sidebar Styling */
 .shopSidebar {
-  width: 350px;
+  flex: 0 0 300px;
   padding: 20px;
   background: white;
   border-radius: 10px;
@@ -50,5 +51,19 @@
 
 /* Product Display */
 .shopBody {
- 
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+@media (max-width: 768px) {
+  .shopContainer {
+    flex-direction: column;
+    padding: 20px 16px;
+  }
+
+  .shopSidebar,
+  .shopBody {
+    width: 100%;
+    flex-basis: auto;
+  }
 }

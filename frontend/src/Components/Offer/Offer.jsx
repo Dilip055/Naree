@@ -4,9 +4,6 @@ import styles from './Offer.module.css'
 
 const Offer = () => {
   return (
-    <>
-   
-
     <div className={styles.productbanner}>
       <div className={styles.bannertext}>
         <h2>Celebrate Holi in Style!</h2>
@@ -14,11 +11,10 @@ const Offer = () => {
         <button className={styles.shopbtn}>SHOP NOW</button>
       </div>
 
-      <div className="product-slider">
+      <div className={styles.videoSlider}>
         <VideoSlider />
       </div>
     </div>
-    </>
   )
 }
 

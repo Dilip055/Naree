@@ -4,6 +4,7 @@
     color: #ffffff;
     padding: 40px 0;
     font-family: Arial, sans-serif;
+    overflow-wrap: anywhere;
   }
   
 .footerLogo img{
@@ -12,7 +13,12 @@
 }
 .footerMenu{
   display: flex;
-  justify-content: space-evenly
+  justify-content: space-between;
+}
+
+.footerMenu > * {
+  flex: 1 1 0;
+  min-width: 0;
 }
 .footerheading, .footercolblock{
   margin-bottom: 8px;
@@ -30,7 +36,7 @@
 
 }
 .footerInfo li p{
-  font-size: 15px;
+  font-size: 14px;
   color: #000;
   display: flex;
   align-items: center;
@@ -76,7 +82,9 @@ text-decoration: none;
     font-weight: 400;
 }
 .sibFormMessagePanelTextCenter input{
-    width: 90%;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
     height: 50px;
     border-radius: 5px;
     border: none;
@@ -90,4 +98,33 @@ text-decoration: none;
     color: #000;
     margin-top: 10px;
     margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 32px 0 24px;
+  }
+
+  .footerMenu {
+    flex-direction: column;
+  }
+
+  .footerLogo img {
+    width: 140px;
+  }
+
+  .footerInfo li p {
+    flex-wrap: wrap;
+    overflow-wrap: anywhere;
+  }
+
+  .tfsocialicon {
+    gap: 16px;
+    margin-top: 20px;
+  }
+
+  .footerBottom {
+    padding: 0 16px;
+    font-size: 13px;
+  }
 }

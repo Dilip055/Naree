@@ -326,28 +326,6 @@ h2 {
 
 
 
-.chat-overlay {
-  position: fixed;
-  top: 90px;
-  right: 70px;
-  background: rgba(0, 0, 0, 0.4);
-  border-radius: 10px;
- 
-  z-index: 10000;
-}
-
-/* 📌 Chat Modal */
-.chatmodal {
-  background: white;
-  width: 350px;
-  padding-bottom: 20px;
-  border-radius: 10px;
-  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.3);
-  animation: slideIn 0.3s ease-in-out;
-  position: relative;
-}
-
-/* 📌 Animation Effect */
 @keyframes slideIn {
   from {
     transform: translateY(20px);
@@ -398,20 +376,6 @@ h2 {
   padding: 20px;
   border-radius: 50%;
 }
-.loader {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(255, 255, 255, 0.9);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 22px;
-  font-weight: bold;
-  z-index: 9999;
-}
 /* Loader container */
 .loader-container {
   position: fixed;
@@ -451,10 +415,6 @@ h2 {
 
 
 
-
-.product-slider {
-  width: 65%;
-}
 
 .product-card {
   background: #fff;
@@ -555,17 +515,7 @@ h2 {
   position: relative;
 }
 
-/* 📌 Animation Effect */
-@keyframes slideIn {
-  from {
-    transform: translateY(20px);
-    opacity: 0;
-  }
-  to {
-    transform: translateY(0);
-    opacity: 1;
-  }
-}
+
 
 /* 📌 Close Button */
 .close-btn {
@@ -882,4 +832,14 @@ h2 {
   background: #f9f9f9;
   padding: 15px;
   border-radius: 10px;
+}
+
+/* Mobile Responsive Floating Buttons */
+@media (max-width: 768px) {
+  .whatsapp { right: 20px; bottom: 12px; }
+  .whatsapp a img { width: 42px; height: 42px; }
+  .chat-button { right: 20px; bottom: 65px; }
+  .chat-button a img { width: 42px; height: 42px; }
+  .chat-overlay { top: auto; right: 10px; bottom: 120px; left: 10px; }
+  .chat-modal { width: 100%; box-sizing: border-box; }
 }

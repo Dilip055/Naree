@@ -5,7 +5,8 @@ import ProductCard from "./ProductCard";
 import { ProductContext } from "../CartContext/ProductContext";
 
 const Products = ({ filters }) => {
-  const { products } = useContext(ProductContext);
+  const { products: contextProducts } = useContext(ProductContext);
+  const products = Array.isArray(contextProducts) ? contextProducts : [];
   
   const [currentPage, setCurrentPage] = useState(0);
   const itemsPerPage = 8;
@@ -15,7 +16,7 @@ const Products = ({ filters }) => {
     const priceRange = filters.price ? filters.price.split("-").map(Number) : [];
     
     return (
-      (filters.fabric === "" || product.Fabric === filters.fabric) &&
+      (filters.fabric === "" || product.fabric === filters.fabric) &&
       (filters.price === "" || 
         (priceRange.length === 2 && product.price >= priceRange[0] && product.price <= priceRange[1]))
     );

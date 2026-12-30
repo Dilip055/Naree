@@ -15,9 +15,17 @@ export const ProductProvider = ({ children }) => {
     setLoading(true);
     try {
       const res = await axios.get(`${BASE_URL}/api/products/productItems`);
-      setProducts(res.data);
+      const payload = res.data;
+      const productList = [
+        payload,
+        payload?.products,
+        payload?.items,
+        payload?.data,
+      ].find(Array.isArray) ?? [];
+      setProducts(productList);
     } catch (error) {
       console.error("Error fetching products:", error);
+      setProducts([]);
       toast.error("Failed to load products.");
     } finally {
       setLoading(false);
